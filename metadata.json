@@ -1,0 +1,6 @@
+{
+  "name": "ArogyaRelay AI",
+  "description": "Disaster-time healthcare communication and coordination platform connecting affected families with authorised relief workers through multilingual voice intake, deterministic priority triage, and verified health guidance.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
